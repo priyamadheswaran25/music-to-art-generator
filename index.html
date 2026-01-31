@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kinetic Mandala | Audio-Reactive Art</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Outfit:wght@300;600;800&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.6.0/p5.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.6.0/addons/p5.sound.min.js"></script>
+</head>
+<body>
+    <div id="ui-container">
+        <header>
+            <h1>Kinetic Mandala</h1>
+            <p>Audio-Reactive Generative Art</p>
+        </header>
+
+        <div class="controls-card glass">
+            <div class="control-group">
+                <label for="audio-source">Audio Source</label>
+                <select id="audio-source">
+                    <option value="mic">Microphone</option>
+                    <option value="file">Local File</option>
+                </select>
+            </div>
+
+            <div id="file-input-container" class="control-group hidden">
+                <label for="music-file" class="file-label">Upload MP3</label>
+                <input type="file" id="music-file" accept="audio/*">
+            </div>
+
+            <div class="control-group">
+                <label for="sensitivity">Sensitivity</label>
+                <input type="range" id="sensitivity" min="1" max="100" value="50">
+            </div>
+
+            <div class="control-group">
+                <label for="theme">Visual Theme</label>
+                <select id="theme">
+                    <option value="neon">Neon Pulse</option>
+                    <option value="ether">Ether Flow</option>
+                    <option value="monochrome">Dark Matter</option>
+                </select>
+            </div>
+
+            <button id="start-btn" class="primary-btn">Start Experience</button>
+        </div>
+
+        <footer>
+            <p>Play music and watch the patterns evolve.</p>
+        </footer>
+    </div>
+
+    <div id="canvas-container"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
